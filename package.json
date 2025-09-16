@@ -21,5 +21,8 @@
     },
     "testModule": "tests/main.js",
     "modern": true
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
   }
 }
